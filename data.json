@@ -1274,6 +1274,19 @@
     "image": "https://files.cardrush.media/pokemon/ocha_products/85232.webp"
   },
   {
+    "name": "メガガブリアスZex 【SAR】{111/078}[M7]",
+    "priceS": 3800,
+    "priceA": 2100,
+    "priceB": 1000,
+    "priceC": 350,
+    "priceD": 35,
+    "画像URL": "https://files.cardrush.media/pokemon/ocha_products/93435.webp",
+    "id": "card-100",
+    "code": "",
+    "rarity": "SAR",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/93435.webp"
+  },
+  {
     "name": "ナンジャモ 【SAR】{350/190}[SV4a]",
     "priceS": 3800,
     "priceA": 2100,
@@ -1281,7 +1294,7 @@
     "priceC": 350,
     "priceD": 35,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/51079.webp",
-    "id": "card-100",
+    "id": "card-101",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/51079.webp"
@@ -1294,7 +1307,7 @@
     "priceC": 330,
     "priceD": 33,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/38394.webp",
-    "id": "card-101",
+    "id": "card-102",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38394.webp"
@@ -1307,7 +1320,7 @@
     "priceC": 330,
     "priceD": 33,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/85234.webp",
-    "id": "card-102",
+    "id": "card-103",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/85234.webp"
@@ -1320,7 +1333,7 @@
     "priceC": 330,
     "priceD": 33,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/85236.webp",
-    "id": "card-103",
+    "id": "card-104",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/85236.webp"
@@ -1333,7 +1346,7 @@
     "priceC": 330,
     "priceD": 33,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/41855.webp",
-    "id": "card-104",
+    "id": "card-105",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/41855.webp"
@@ -1346,23 +1359,10 @@
     "priceC": 320,
     "priceD": 32,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/85231.webp",
-    "id": "card-105",
-    "code": "",
-    "rarity": "SAR",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85231.webp"
-  },
-  {
-    "name": "メガガブリアスZex 【SAR】{111/078}[M7]",
-    "priceS": 3500,
-    "priceA": 1900,
-    "priceB": 960,
-    "priceC": 320,
-    "priceD": 32,
-    "画像URL": "https://files.cardrush.media/pokemon/ocha_products/93435.webp",
     "id": "card-106",
     "code": "",
     "rarity": "SAR",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93435.webp"
+    "image": "https://files.cardrush.media/pokemon/ocha_products/85231.webp"
   },
   {
     "name": "メガサーナイトex ※表面加工エラー【MA】{226/193}[M2a]",
