@@ -3367,19 +3367,6 @@
     "image": "https://files.cardrush.media/pokemon/ocha_products/57380.webp"
   },
   {
-    "name": "カメックス 【AR】{081/078}[M7]",
-    "priceS": 1200,
-    "priceA": 660,
-    "priceB": 330,
-    "priceC": 110,
-    "priceD": 11,
-    "画像URL": "https://files.cardrush.media/pokemon/ocha_products/93405.webp",
-    "id": "card-261",
-    "code": "",
-    "rarity": "AR",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93405.webp"
-  },
-  {
     "name": "アイリスの闘志 【SAR】{247/193}[M2a]",
     "priceS": 600,
     "priceA": 600,
@@ -3387,7 +3374,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/73744.webp",
-    "id": "card-262",
+    "id": "card-261",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/73744.webp"
@@ -3400,7 +3387,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/62004.webp",
-    "id": "card-263",
+    "id": "card-262",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/62004.webp"
@@ -3413,7 +3400,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/63633.webp",
-    "id": "card-264",
+    "id": "card-263",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/63633.webp"
@@ -3426,7 +3413,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/67576.webp",
-    "id": "card-265",
+    "id": "card-264",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67576.webp"
@@ -3439,7 +3426,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/60255.webp",
-    "id": "card-266",
+    "id": "card-265",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/60255.webp"
@@ -3452,7 +3439,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/55724.webp",
-    "id": "card-267",
+    "id": "card-266",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/55724.webp"
@@ -3465,7 +3452,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/67340.webp",
-    "id": "card-268",
+    "id": "card-267",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67340.webp"
@@ -3478,7 +3465,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/79901.webp",
-    "id": "card-269",
+    "id": "card-268",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/79901.webp"
@@ -3491,7 +3478,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/53297.webp",
-    "id": "card-270",
+    "id": "card-269",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/53297.webp"
@@ -3504,7 +3491,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/23012.webp",
-    "id": "card-271",
+    "id": "card-270",
     "code": "",
     "rarity": "CSR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/23012.webp"
@@ -3517,7 +3504,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/23023.webp",
-    "id": "card-272",
+    "id": "card-271",
     "code": "",
     "rarity": "CSR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/23023.webp"
@@ -3530,7 +3517,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/67500.webp",
-    "id": "card-273",
+    "id": "card-272",
     "code": "",
     "rarity": "AR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67500.webp"
@@ -3543,7 +3530,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/43828.webp",
-    "id": "card-274",
+    "id": "card-273",
     "code": "",
     "rarity": "AR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/43828.webp"
@@ -3556,7 +3543,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/67505.webp",
-    "id": "card-275",
+    "id": "card-274",
     "code": "",
     "rarity": "AR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67505.webp"
@@ -3569,7 +3556,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/67273.webp",
-    "id": "card-276",
+    "id": "card-275",
     "code": "",
     "rarity": "AR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67273.webp"
@@ -3582,7 +3569,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/39533.webp",
-    "id": "card-277",
+    "id": "card-276",
     "code": "",
     "rarity": "AR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/39533.webp"
@@ -3595,7 +3582,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/67522.webp",
-    "id": "card-278",
+    "id": "card-277",
     "code": "",
     "rarity": "AR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67522.webp"
@@ -3608,7 +3595,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/39537.webp",
-    "id": "card-279",
+    "id": "card-278",
     "code": "",
     "rarity": "AR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/39537.webp"
@@ -3621,7 +3608,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/59558.webp",
-    "id": "card-280",
+    "id": "card-279",
     "code": "",
     "rarity": "AR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/59558.webp"
@@ -3634,7 +3621,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/67325.webp",
-    "id": "card-281",
+    "id": "card-280",
     "code": "",
     "rarity": "AR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67325.webp"
@@ -3647,7 +3634,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/38382.webp",
-    "id": "card-282",
+    "id": "card-281",
     "code": "",
     "rarity": "AR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38382.webp"
@@ -3660,7 +3647,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/38389.webp",
-    "id": "card-283",
+    "id": "card-282",
     "code": "",
     "rarity": "AR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38389.webp"
@@ -3673,7 +3660,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/22968.webp",
-    "id": "card-284",
+    "id": "card-283",
     "code": "",
     "rarity": "CHR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/22968.webp"
@@ -3686,7 +3673,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/22972.webp",
-    "id": "card-285",
+    "id": "card-284",
     "code": "",
     "rarity": "CHR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/22972.webp"
@@ -3699,7 +3686,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/22989.webp",
-    "id": "card-286",
+    "id": "card-285",
     "code": "",
     "rarity": "CHR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/22989.webp"
@@ -3712,7 +3699,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/35356.webp",
-    "id": "card-287",
+    "id": "card-286",
     "code": "",
     "rarity": "CHR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/35356.webp"
@@ -3725,7 +3712,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/5187.webp",
-    "id": "card-288",
+    "id": "card-287",
     "code": "",
     "rarity": "CHR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/5187.webp"
@@ -3738,7 +3725,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/85230.webp",
-    "id": "card-289",
+    "id": "card-288",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/85230.webp"
@@ -3751,7 +3738,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/41826.webp",
-    "id": "card-290",
+    "id": "card-289",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/41826.webp"
@@ -3764,7 +3751,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/47875.webp",
-    "id": "card-291",
+    "id": "card-290",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/47875.webp"
@@ -3777,7 +3764,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/41828.webp",
-    "id": "card-292",
+    "id": "card-291",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/41828.webp"
@@ -3790,7 +3777,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/51081.webp",
-    "id": "card-293",
+    "id": "card-292",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/51081.webp"
@@ -3803,7 +3790,7 @@
     "priceC": 100,
     "priceD": 10,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/49655.webp",
-    "id": "card-294",
+    "id": "card-293",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/49655.webp"
@@ -3816,7 +3803,7 @@
     "priceC": 90,
     "priceD": 9,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/81469.webp",
-    "id": "card-295",
+    "id": "card-294",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/81469.webp"
@@ -3829,7 +3816,7 @@
     "priceC": 90,
     "priceD": 9,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/81470.webp",
-    "id": "card-296",
+    "id": "card-295",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/81470.webp"
@@ -3842,7 +3829,7 @@
     "priceC": 90,
     "priceD": 9,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/59576.webp",
-    "id": "card-297",
+    "id": "card-296",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/59576.webp"
@@ -3855,7 +3842,7 @@
     "priceC": 90,
     "priceD": 9,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/53326.webp",
-    "id": "card-298",
+    "id": "card-297",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/53326.webp"
@@ -3868,7 +3855,7 @@
     "priceC": 90,
     "priceD": 9,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/83047.webp",
-    "id": "card-299",
+    "id": "card-298",
     "code": "",
     "rarity": "SAR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/83047.webp"
@@ -3881,7 +3868,7 @@
     "priceC": 90,
     "priceD": 9,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/23015.webp",
-    "id": "card-300",
+    "id": "card-299",
     "code": "",
     "rarity": "CSR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/23015.webp"
@@ -3894,7 +3881,7 @@
     "priceC": 90,
     "priceD": 9,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/35368.webp",
-    "id": "card-301",
+    "id": "card-300",
     "code": "",
     "rarity": "CSR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/35368.webp"
@@ -3907,7 +3894,7 @@
     "priceC": 90,
     "priceD": 9,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/43825.webp",
-    "id": "card-302",
+    "id": "card-301",
     "code": "",
     "rarity": "AR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/43825.webp"
@@ -3920,7 +3907,7 @@
     "priceC": 90,
     "priceD": 9,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/67265.webp",
-    "id": "card-303",
+    "id": "card-302",
     "code": "",
     "rarity": "AR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67265.webp"
@@ -3933,7 +3920,7 @@
     "priceC": 90,
     "priceD": 9,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/40577.webp",
-    "id": "card-304",
+    "id": "card-303",
     "code": "",
     "rarity": "AR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/40577.webp"
@@ -3946,7 +3933,7 @@
     "priceC": 90,
     "priceD": 9,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/45901.webp",
-    "id": "card-305",
+    "id": "card-304",
     "code": "",
     "rarity": "AR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/45901.webp"
@@ -3959,7 +3946,7 @@
     "priceC": 90,
     "priceD": 9,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/67270.webp",
-    "id": "card-306",
+    "id": "card-305",
     "code": "",
     "rarity": "AR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67270.webp"
@@ -3972,7 +3959,7 @@
     "priceC": 90,
     "priceD": 9,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/41807.webp",
-    "id": "card-307",
+    "id": "card-306",
     "code": "",
     "rarity": "AR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/41807.webp"
@@ -3985,7 +3972,7 @@
     "priceC": 90,
     "priceD": 9,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/43841.webp",
-    "id": "card-308",
+    "id": "card-307",
     "code": "",
     "rarity": "AR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/43841.webp"
@@ -3998,10 +3985,23 @@
     "priceC": 90,
     "priceD": 9,
     "画像URL": "https://files.cardrush.media/pokemon/ocha_products/38387.webp",
-    "id": "card-309",
+    "id": "card-308",
     "code": "",
     "rarity": "AR",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38387.webp"
+  },
+  {
+    "name": "カメックス 【AR】{081/078}[M7]",
+    "priceS": 1000,
+    "priceA": 540,
+    "priceB": 270,
+    "priceC": 90,
+    "priceD": 9,
+    "画像URL": "https://files.cardrush.media/pokemon/ocha_products/93405.webp",
+    "id": "card-309",
+    "code": "",
+    "rarity": "AR",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/93405.webp"
   },
   {
     "name": "テツノカイナex 【SAR】{088/066}[SV4M]",
